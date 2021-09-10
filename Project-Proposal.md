@@ -1,7 +1,7 @@
 ## Overview
 Our project will consist of an AI agent that learns to play multiple Atari 2600 video games; among these will be many classics such as Asteroid, Centipede, and Pac-Man. The system will use computer vision to view an emulator running one of the various games. Using the output from the computer vision, the AI agent will recognize the score and use that to know how well it is performing. Many Atari games use the same user interface and inputs which is what will allow for the flexibility. 
 
-We are drawing inspiration from the Agent57 project(https://arxiv.org/abs/2003.13350), where the paper's authors where able to build an AI that performed better than human players on 57 Atari games. While our project won't perform that that level, it will be a fun and engaging learning experience. 
+We are drawing inspiration from the Agent57 project(https://arxiv.org/abs/2003.13350), where the paper's authors where able to build an AI that performed better than human players on 57 Atari games. While our project won't perform at that level, it will be a fun and engaging learning experience. 
 
 ## Required Technologies
 The first requirement for this project is an Atari emulator that can run the desired games. From there we will need a computer vision system and a reinforcement training algorithm to train the agent. Python and Java will be the primary languages used as they both have a wide variety of open libraries that can help in development. 

@@ -4,7 +4,7 @@
 Sep 21, 2021
 ## Duration
 
-##m Absent
+## Absent
 
 ## Meeting Summary
 ### What have you done?

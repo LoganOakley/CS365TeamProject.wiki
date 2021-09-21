@@ -3,9 +3,9 @@
 ## Meeting Date
 Sep 21, 2021
 ## Duration
-
+6:50 PM - 
 ## Absent
-
+None
 ## Meeting Summary
 ### What have you done?
 We have discussed the team project proposal.

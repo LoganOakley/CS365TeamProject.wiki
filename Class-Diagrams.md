@@ -5,8 +5,8 @@ https://lucid.app/lucidchart/54cc36fe-f391-4784-960c-35b3172b69d9/edit?view_item
 
 
 - Computer Vision:
+https://lucid.app/lucidchart/f38d8a7b-f635-48f5-bb84-9b08e34cfeb1/edit?viewport_loc=-10%2C41%2C1707%2C779%2C0_0&invitationId=inv_ff359c24-aab6-4430-9c4b-0cadf71c3d28
 
- Zach
 
 - AI:
 https://lucid.app/lucidchart/a3c1913d-a10b-49d6-9de9-9fd001addc98/edit?invitationId=inv_4c1f84dd-5e55-4e1d-a550-17390384b2be

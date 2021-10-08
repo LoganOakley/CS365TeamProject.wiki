@@ -10,4 +10,4 @@ https://lucid.app/lucidchart/f38d8a7b-f635-48f5-bb84-9b08e34cfeb1/edit?viewport_
 
 - AI:
 https://lucid.app/lucidchart/a3c1913d-a10b-49d6-9de9-9fd001addc98/edit?invitationId=inv_4c1f84dd-5e55-4e1d-a550-17390384b2be
-![](https://github.com/LoganOakley/CS365TeamProject/blob/864493504319adeca2ae9610a2abe405c69e3472/Reinforcement%20Agent%20(1).png)
+![](https://github.com/LoganOakley/CS365TeamProject/blob/00e2d0844fc7f9a81a5b601f5f92d7dc62f943ef/Reinforcement%20Agent.png)

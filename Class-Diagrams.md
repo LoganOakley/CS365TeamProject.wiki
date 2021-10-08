@@ -1,7 +1,7 @@
 
 - User Interface:  
 https://lucid.app/lucidchart/54cc36fe-f391-4784-960c-35b3172b69d9/edit?view_items=AaSfLzp5uOjJ%2CW0Rf5Z3G5S18%2Cp8Rf0dTFS_vG%2CHdSfqt.S_06T%2C99RfUGQtGfPB%2Cc9RfXWY19p0_%2C46Rf7p3ElYaM%2CpcSfsGzdaL5-%2CM8RfIzbf443v&invitationId=inv_dc230afa-1634-44aa-ade7-6eabfda9a031
-![](https://github.com/LoganOakley/CS365TeamProject/blob/main/UI%Class%Diagram.PNG)
+![](https://raw.githubusercontent.com/LoganOakley/CS365TeamProject/main/UI%20Class%20Diagram.PNG)
 
 - Computer Vision:
 
